@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#034edd" />
   <title>一站式数字会展平台</title>
+  <link rel="preload" as="image" href="assets/hero-background.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/section-01-hero.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/section-02-about.webp" fetchpriority="high" />
   <style>
     :root {
       --ease-out: cubic-bezier(.22, .72, .2, 1);
@@ -105,14 +108,16 @@
       left: 5.3333%;
       width: 89.3333%;
       height: 13.9483%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       overflow: hidden;
-      background: #fff;
+      background: #f2f7ff;
+      border-radius: 0 0 8px 8px;
     }
 
     .about-copy-fix img {
-      position: absolute;
-      top: 16.129%;
-      left: 0;
+      position: static;
       width: 89.7512%;
       height: auto;
     }
@@ -436,61 +441,61 @@
   <main class="h5-page" aria-label="一站式数字会展平台 H5">
     <section class="motion-section hero is-visible" aria-label="首页主视觉">
       <div class="hero-stage">
-        <img class="section-image hero-background" src="assets/hero-background.png" width="1125" height="700" alt="" />
-        <img class="section-image hero-reveal" src="assets/section-01-hero.png" width="1125" height="700" alt="一站式数字会展平台，让会展更轻松，让价值更高效" />
+        <img class="section-image hero-background" src="assets/hero-background.webp" width="1125" height="700" fetchpriority="high" decoding="sync" alt="" />
+        <img class="section-image hero-reveal" src="assets/section-01-hero.webp" width="1125" height="700" fetchpriority="high" decoding="sync" alt="一站式数字会展平台，让会展更轻松，让价值更高效" />
       </div>
     </section>
 
     <section class="motion-section about-section" aria-label="专业的数字会展服务商">
-      <img class="section-image" loading="eager" src="assets/section-02-about.png" width="1125" height="1778" alt="专业的数字会展服务商：懂会展、精技术、重服务" />
-      <span class="about-copy-fix about-copy-one"><img src="assets/about-copy-one.png" alt="" /></span>
-      <span class="about-copy-fix about-copy-two"><img src="assets/about-copy-two.png" alt="" /></span>
-      <span class="about-copy-fix about-copy-three"><img src="assets/about-copy-three.png" alt="" /></span>
+      <img class="section-image" loading="eager" fetchpriority="high" src="assets/section-02-about.webp" width="1125" height="1778" alt="专业的数字会展服务商：懂会展、精技术、重服务" />
+      <span class="about-copy-fix about-copy-one"><img src="assets/about-copy-one-text.webp" alt="" /></span>
+      <span class="about-copy-fix about-copy-two"><img src="assets/about-copy-two-text.webp" alt="" /></span>
+      <span class="about-copy-fix about-copy-three"><img src="assets/about-copy-three-text.webp" alt="" /></span>
     </section>
 
     <section class="motion-section flow-section" aria-label="会议展览全流程数字化平台">
-      <img class="flow-piece flow-header" loading="lazy" src="assets/flow-header.png" width="1125" height="124" alt="会议展览全流程数字化平台" />
-      <img class="flow-piece flow-row flow-from-left" loading="lazy" src="assets/flow-before.png" width="1125" height="298" alt="会前精心筹备" />
-      <img class="flow-piece flow-row flow-from-right" loading="lazy" src="assets/flow-during.png" width="1125" height="298" alt="会中高效执行" />
-      <img class="flow-piece flow-row flow-from-left" loading="lazy" src="assets/flow-after.png" width="1125" height="338" alt="会后复盘优化" />
+      <img class="flow-piece flow-header" loading="lazy" src="assets/flow-header.webp" width="1125" height="124" alt="会议展览全流程数字化平台" />
+      <img class="flow-piece flow-row flow-from-left" loading="lazy" src="assets/flow-before.webp" width="1125" height="298" alt="会前精心筹备" />
+      <img class="flow-piece flow-row flow-from-right" loading="lazy" src="assets/flow-during.webp" width="1125" height="298" alt="会中高效执行" />
+      <img class="flow-piece flow-row flow-from-left" loading="lazy" src="assets/flow-after.webp" width="1125" height="338" alt="会后复盘优化" />
     </section>
 
     <section class="motion-section finance-section" aria-label="业财一体化与智能对账">
-      <img class="section-image" loading="lazy" src="assets/section-04-finance.png" width="1125" height="1075" alt="业财一体化、智能对账与财务透明化" />
-      <span class="finance-spin finance-spin-one"><img src="assets/finance-arrow.png" alt="" /></span>
-      <span class="finance-spin finance-spin-two"><img src="assets/finance-arrow.png" alt="" /></span>
-      <span class="finance-spin finance-spin-three"><img src="assets/finance-arrow.png" alt="" /></span>
+      <img class="section-image" loading="lazy" src="assets/section-04-finance.webp" width="1125" height="1075" alt="业财一体化、智能对账与财务透明化" />
+      <span class="finance-spin finance-spin-one"><img src="assets/finance-arrow.webp" alt="" /></span>
+      <span class="finance-spin finance-spin-two"><img src="assets/finance-arrow.webp" alt="" /></span>
+      <span class="finance-spin finance-spin-three"><img src="assets/finance-arrow.webp" alt="" /></span>
     </section>
 
     <section class="motion-section" aria-label="AI 智能化赋能">
-      <img class="section-image" loading="lazy" src="assets/section-05-ai.png" width="1125" height="874" alt="AI 智能助手、智能营销和内容生成" />
+      <img class="section-image" loading="lazy" src="assets/section-05-ai.webp" width="1125" height="874" alt="AI 智能助手、智能营销和内容生成" />
     </section>
 
     <section class="motion-section service-section" aria-label="服务覆盖场景">
-      <img class="service-scene" loading="lazy" src="assets/service-scene.png" width="1005" height="1005" alt="" />
-      <img class="service-title" loading="lazy" src="assets/service-title.png" width="649" height="84" alt="服务覆盖场景" />
-      <span class="service-orb-group orb-live"><img class="service-orb-art" src="assets/service-orb.png" alt="" /><img class="service-orb-text" src="assets/service-text-live.png" alt="线上直播" /></span>
-      <span class="service-orb-group orb-meeting"><img class="service-orb-art" src="assets/service-orb.png" alt="" /><img class="service-orb-text" src="assets/service-text-meeting.png" alt="会议培训" /></span>
-      <span class="service-orb-group orb-annual"><img class="service-orb-art" src="assets/service-orb.png" alt="" /><img class="service-orb-text" src="assets/service-text-annual.png" alt="全国学术年会" /></span>
-      <span class="service-orb-group orb-training"><img class="service-orb-art" src="assets/service-orb.png" alt="" /><img class="service-orb-text" src="assets/service-text-training.png" alt="培训考核" /></span>
-      <span class="service-orb-group orb-workshop"><img class="service-orb-art" src="assets/service-orb.png" alt="" /><img class="service-orb-text" src="assets/service-text-workshop.png" alt="工作坊" /></span>
+      <img class="service-scene" loading="lazy" src="assets/service-scene.webp" width="1005" height="1005" alt="" />
+      <img class="service-title" loading="lazy" src="assets/service-title.webp" width="649" height="84" alt="服务覆盖场景" />
+      <span class="service-orb-group orb-live"><img class="service-orb-art" src="assets/service-orb.webp" alt="" /><img class="service-orb-text" src="assets/service-text-live.webp" alt="线上直播" /></span>
+      <span class="service-orb-group orb-meeting"><img class="service-orb-art" src="assets/service-orb.webp" alt="" /><img class="service-orb-text" src="assets/service-text-meeting.webp" alt="会议培训" /></span>
+      <span class="service-orb-group orb-annual"><img class="service-orb-art" src="assets/service-orb.webp" alt="" /><img class="service-orb-text" src="assets/service-text-annual.webp" alt="全国学术年会" /></span>
+      <span class="service-orb-group orb-training"><img class="service-orb-art" src="assets/service-orb.webp" alt="" /><img class="service-orb-text" src="assets/service-text-training.webp" alt="培训考核" /></span>
+      <span class="service-orb-group orb-workshop"><img class="service-orb-art" src="assets/service-orb.webp" alt="" /><img class="service-orb-text" src="assets/service-text-workshop.webp" alt="工作坊" /></span>
     </section>
 
     <section class="motion-section" aria-label="客户案例">
-      <img class="section-image" loading="lazy" src="assets/section-07-cases.png" width="1125" height="1724" alt="中华护理学会、北京医学会与重庆护理学会客户案例" />
+      <img class="section-image" loading="lazy" src="assets/section-07-cases.webp" width="1125" height="1724" alt="中华护理学会、北京医学会与重庆护理学会客户案例" />
       <button class="hotspot case-one" type="button" data-preview="0" aria-label="查看中华护理学会案例大图"></button>
       <button class="hotspot case-two" type="button" data-preview="1" aria-label="查看北京医学会案例大图"></button>
       <button class="hotspot case-three" type="button" data-preview="2" aria-label="查看重庆护理学会案例大图"></button>
     </section>
 
     <section class="motion-section contact-section" aria-label="联系与二维码">
-      <img class="contact-layer contact-background" loading="lazy" src="assets/contact-background.png" width="1125" height="454" alt="" />
-      <img class="contact-layer contact-footer" loading="lazy" src="assets/contact-footer.png" width="1125" height="129" alt="" />
-      <img class="contact-layer contact-title" loading="lazy" src="assets/contact-title.png" width="826" height="84" alt="成就每一次会议成功" />
-      <img class="contact-layer contact-copy" loading="lazy" src="assets/contact-copy.png" width="976" height="94" alt="以数字技术连接会议组织、现场服务与数据运营，持续为专业机构创造更高效、更智能的会展体验。" />
-      <img class="contact-layer contact-qr" loading="lazy" src="assets/contact-qr-group.png" width="398" height="398" alt="联系二维码" />
-      <span class="qr-arrow-motion qr-arrow-left"><img src="assets/qr-arrow.png" alt="" /></span>
-      <span class="qr-arrow-motion qr-arrow-right"><img src="assets/qr-arrow.png" alt="" /></span>
+      <img class="contact-layer contact-background" loading="lazy" src="assets/contact-background.webp" width="1125" height="454" alt="" />
+      <img class="contact-layer contact-footer" loading="lazy" src="assets/contact-footer.webp" width="1125" height="129" alt="" />
+      <img class="contact-layer contact-title" loading="lazy" src="assets/contact-title.webp" width="826" height="84" alt="成就每一次会议成功" />
+      <img class="contact-layer contact-copy" loading="lazy" src="assets/contact-copy.webp" width="976" height="94" alt="以数字技术连接会议组织、现场服务与数据运营，持续为专业机构创造更高效、更智能的会展体验。" />
+      <img class="contact-layer contact-qr" loading="lazy" src="assets/contact-qr-group.webp" width="398" height="398" alt="联系二维码" />
+      <span class="qr-arrow-motion qr-arrow-left"><img src="assets/qr-arrow.webp" alt="" /></span>
+      <span class="qr-arrow-motion qr-arrow-right"><img src="assets/qr-arrow.webp" alt="" /></span>
       <button class="hotspot qr-hotspot" type="button" data-qr aria-label="放大二维码"></button>
     </section>
   </main>
@@ -499,7 +504,7 @@
     <div class="preview-card" id="previewCard">
       <button class="preview-close" id="previewClose" type="button" aria-label="关闭预览"></button>
       <button class="preview-nav preview-prev" id="previewPrev" type="button" aria-label="上一张">‹</button>
-      <img class="preview-media" id="previewMedia" src="assets/case-zhhl.png" alt="客户案例预览" />
+      <img class="preview-media" id="previewMedia" src="assets/case-zhhl.webp" alt="客户案例预览" />
       <button class="preview-nav preview-next" id="previewNext" type="button" aria-label="下一张">›</button>
     </div>
   </div>
@@ -541,11 +546,11 @@
       }
 
       const cases = [
-        { src: 'assets/case-zhhl.png', alt: '中华护理学会案例' },
-        { src: 'assets/case-bjmx.png', alt: '北京医学会案例' },
-        { src: 'assets/case-cqhl.png', alt: '重庆护理学会案例' }
+        { src: 'assets/case-zhhl.webp', alt: '中华护理学会案例' },
+        { src: 'assets/case-bjmx.webp', alt: '北京医学会案例' },
+        { src: 'assets/case-cqhl.webp', alt: '重庆护理学会案例' }
       ];
-      const qr = { src: 'assets/contact-qr.png', alt: '联系二维码' };
+      const qr = { src: 'assets/contact-qr.webp', alt: '联系二维码' };
       const preview = document.getElementById('preview');
       const card = document.getElementById('previewCard');
       const media = document.getElementById('previewMedia');
