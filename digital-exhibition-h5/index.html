@@ -126,6 +126,38 @@
     .about-copy-two { top: 56.9179%; }
     .about-copy-three { top: 81.5523%; }
 
+    /* Figma updated the two introductory paragraphs to a two-character first-line indent.
+       These text layers deliberately sit on the existing white image background so the
+       original title, imagery, proportions and card artwork remain untouched. */
+    .about-intro-copy,
+    .finance-intro-copy {
+      position: absolute;
+      z-index: 3;
+      left: 5.3333%;
+      width: 89.3333%;
+      margin: 0;
+      color: #333;
+      background: #fff;
+      font-family: "Alibaba PuHuiTi 3.0", "Microsoft YaHei", Arial, sans-serif;
+      font-size: clamp(14px, 3.5556vw, 15.3px);
+      font-weight: 400;
+      line-height: 1.58;
+      letter-spacing: 0;
+      text-indent: 2em;
+    }
+
+    .about-intro-copy {
+      top: 9.3%;
+      min-height: 13.8%;
+      padding-top: .15em;
+    }
+
+    .finance-intro-copy {
+      top: 10.7%;
+      min-height: 16.8%;
+      padding-top: .08em;
+    }
+
     .flow-section {
       opacity: 1;
       transform: none;
@@ -163,6 +195,11 @@
       opacity: 1;
       transform: translate3d(0, 0, 0);
     }
+
+    /* The three stages share one entrance moment; the only difference is direction. */
+    .flow-section.is-visible .flow-row:nth-of-type(2) { transition-delay: .04s; }
+    .flow-section.is-visible .flow-row:nth-of-type(3) { transition-delay: .10s; }
+    .flow-section.is-visible .flow-row:nth-of-type(4) { transition-delay: .16s; }
 
     .finance-section { position: relative; }
 
@@ -448,6 +485,7 @@
 
     <section class="motion-section about-section" aria-label="专业的数字会展服务商">
       <img class="section-image" loading="eager" fetchpriority="high" src="assets/section-02-about.webp" width="1125" height="1778" alt="专业的数字会展服务商：懂会展、精技术、重服务" />
+      <p class="about-intro-copy">专注会展行业数字化十余年，为各类学术会议、行业峰会、展览展示提供全场景、一体化的数字会展解决方案，助力主办方降本提效，打造卓越参会体验，提升活动影响力。</p>
       <span class="about-copy-fix about-copy-one"><img src="assets/about-copy-one-text.webp" alt="" /></span>
       <span class="about-copy-fix about-copy-two"><img src="assets/about-copy-two-text.webp" alt="" /></span>
       <span class="about-copy-fix about-copy-three"><img src="assets/about-copy-three-text.webp" alt="" /></span>
@@ -462,6 +500,7 @@
 
     <section class="motion-section finance-section" aria-label="业财一体化与智能对账">
       <img class="section-image" loading="lazy" src="assets/section-04-finance.webp" width="1125" height="1075" alt="业财一体化、智能对账与财务透明化" />
+      <p class="finance-intro-copy">打通报名收费、发票开具、费用报销、成本核算的全链条。所有财务数据与业务活动（如门票销售、展位费、广告费）自动关联，实现财务数据的实时归集与透明化。</p>
       <span class="finance-spin finance-spin-one"><img src="assets/finance-arrow.webp" alt="" /></span>
       <span class="finance-spin finance-spin-two"><img src="assets/finance-arrow.webp" alt="" /></span>
       <span class="finance-spin finance-spin-three"><img src="assets/finance-arrow.webp" alt="" /></span>
